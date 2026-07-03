@@ -14,7 +14,7 @@
 
 I design and ship software end to end — desktop tools, games, and AI-powered web apps. I work in public and share the process along the way.
 
-**Currently:** co-founder of **Wolf Strike**, a multiplayer FPS in development — building small AI products along the way.
+**Currently:** co-founder of **Wolf Strike**, a multiplayer werewolf FPS in development — building small AI products along the way.
 
 ### Featured project
 
